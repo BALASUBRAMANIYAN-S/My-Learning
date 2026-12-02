@@ -1,13 +1,7 @@
 ======================================================================
                COMPLETE DSA ROADMAP FOR BEGINNERS
 ======================================================================
-
-----------------------------------------------------------------------
-[ PHASE 0: BEFORE DSA (PREREQUISITES) ]
-----------------------------------------------------------------------
 Language: Pick one (e.g., JavaScript, C++, Python, Java). 
-Since you work with JS, you can comfortably learn DSA in JavaScript.
-
 Be comfortable with:
 [ ] Variables & Data Types
 [ ] If / Else Statements
@@ -24,19 +18,11 @@ Be comfortable with:
 ======================================================================
 
 1. TIME & SPACE COMPLEXITY
-----------------------------------------------------------------------
-Learn this first! It helps you understand why one solution is better.
-Topics:
-[ ] Big-O Notation: O(1), O(log n), O(n), O(n log n), O(n^2)
+[ ] Big-O Notation: O(1), O(log n), O(n), O(log n), O(n^2)
 [ ] Space complexity (Auxiliary space vs Input space)
 [ ] Best / Average / Worst case scenarios
-Practice: Analyze simple loops, nested loops, array operations, and 
-searching algorithms.
-
 
 2. ARRAYS ⭐⭐⭐
-----------------------------------------------------------------------
-Master arrays before moving on to anything else.
 Learn:
 [ ] Traversal, Insert, Delete, Searching, Reverse, Min/Max
 [ ] Prefix Sum
@@ -56,7 +42,6 @@ Problems (Target: 20-30):
 
 
 3. STRINGS ⭐⭐⭐
-----------------------------------------------------------------------
 Learn:
 [ ] Character frequency & String manipulation
 [ ] Palindromes & Anagrams
@@ -72,7 +57,6 @@ Problems (Target: 15-20):
 
 
 4. HASHING ⭐⭐⭐
-----------------------------------------------------------------------
 Learn:
 [ ] HashMap / HashSet (In JS: Map, Set, Objects)
 [ ] Frequency map
@@ -87,7 +71,6 @@ Problems (Target: 15-20):
 
 
 5. LINKED LIST
-----------------------------------------------------------------------
 Learn:
 [ ] Singly Linked List & Doubly Linked List
 [ ] Insert, Delete, Reverse operations
@@ -103,7 +86,6 @@ Problems (Target: 15-20):
 
 
 6. STACK & QUEUE
-----------------------------------------------------------------------
 Learn Stack (LIFO):
 [ ] Push / Pop operations
 [ ] Monotonic Stack
@@ -121,7 +103,6 @@ Problems (Target: 15-20):
 
 
 7. RECURSION ⭐⭐⭐
-----------------------------------------------------------------------
 Goal: Understand recursive thinking, don't get stuck on math.
 Learn:
 [ ] Base case & Recursive case
@@ -137,7 +118,6 @@ Problems:
 
 
 8. BINARY SEARCH ⭐⭐⭐
-----------------------------------------------------------------------
 Learn:
 [ ] Normal binary search
 [ ] Search space concepts
@@ -154,7 +134,6 @@ Problems (Target: 15):
 
 
 9. TREES ⭐⭐⭐⭐ (Major Interview Topic)
-----------------------------------------------------------------------
 Learn Structure: Tree -> Binary Tree -> BST
 Learn Traversals:
 [ ] Preorder, Inorder, Postorder, Level Order (BFS)
@@ -174,7 +153,6 @@ Problems (Target: 20-25):
 
 
 10. HEAP / PRIORITY QUEUE
-----------------------------------------------------------------------
 Learn:
 [ ] Min Heap & Max Heap
 [ ] Insert, Delete, Heapify operations
@@ -188,7 +166,6 @@ Problems (Target: 10-15):
 
 
 11. GRAPHS ⭐⭐⭐⭐
-----------------------------------------------------------------------
 Learn in this exact order:
 Graph -> Representation (Adjacency List/Matrix) -> BFS -> DFS -> 
 Connected Components -> Cycle Detection -> Shortest Path -> Topo Sort
@@ -208,7 +185,6 @@ Problems (Target: 20-25):
 
 
 12. BACKTRACKING
-----------------------------------------------------------------------
 Learn:
 [ ] Decision tree format
 [ ] The Pattern: Choose -> Explore -> Undo
@@ -223,8 +199,6 @@ Problems (Target: 10-15):
 
 
 13. DYNAMIC PROGRAMMING ⭐⭐⭐⭐
-----------------------------------------------------------------------
-*Note: Do not start DP until you are strong in Recursion & Trees.*
 Learn Flow:
 Recursion -> Memoization (Top-Down) -> Tabulation (Bottom-Up) -> Space Opt.
 
@@ -239,7 +213,6 @@ Problems (Target: 20-30):
 
 
 14. ADVANCED TOPICS (Optional / Later stage)
-----------------------------------------------------------------------
 Only tackle these after mastering steps 1-13:
 [ ] Trie (Prefix Tree)
 [ ] Segment Tree / Fenwick Tree
